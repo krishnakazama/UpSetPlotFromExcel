@@ -1,0 +1,4 @@
+pandas
+matplotlib
+upsetplot
+openpyxl  # Needed to read .xlsx files with pandas
